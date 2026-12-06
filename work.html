@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work | Wendy's Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;1,9..40,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    <main class="browser-window">
+      <header class="window-header">
+        <a href="index.html" class="logo-box">WENDY</a>
+        <nav class="main-nav">
+          <a href="work.html" class="active">Work</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </header>
+
+      <section class="page-content">
+        <div class="page-header-box">
+          <h2>Selected Work</h2>
+          <hr class="dashed-divider">
+          <p>Click a folder to browse projects, then click <strong>View Process</strong> on any project to see how it was made.</p>
+        </div>
+
+        <div class="folder-grid" role="tablist" aria-label="Project Categories">
+          <button class="folder-btn active" data-category="3d-vr" role="tab" aria-selected="true">
+            <div class="folder-icon">
+              <span class="folder-tab"></span>
+              <div class="folder-body">01</div>
+            </div>
+            <span class="folder-label">3D and VR</span>
+          </button>
+
+          <button class="folder-btn" data-category="animations-video" role="tab" aria-selected="false">
+            <div class="folder-icon">
+              <span class="folder-tab"></span>
+              <div class="folder-body">02</div>
+            </div>
+            <span class="folder-label">Animations and Video</span>
+          </button>
+
+          <button class="folder-btn" data-category="graphic-web" role="tab" aria-selected="false">
+            <div class="folder-icon">
+              <span class="folder-tab"></span>
+              <div class="folder-body">03</div>
+            </div>
+            <span class="folder-label">Graphic, Web and UI/UX Design</span>
+          </button>
+
+          <button class="folder-btn" data-category="posters" role="tab" aria-selected="false">
+            <div class="folder-icon">
+              <span class="folder-tab"></span>
+              <div class="folder-body">04</div>
+            </div>
+            <span class="folder-label">Posters</span>
+          </button>
+        </div>
+
+        <div class="folder-contents-box">
+          <div class="folder-path-bar">
+            <span id="current-folder-path">C:\Portfolio\Work\3D and VR\</span>
+          </div>
+
+          <div class="category-panel active" id="3d-vr" role="tabpanel">
+            <div class="projects-grid">
+              <article class="project-card">
+                <div class="project-tag">VR, 3D and Web</div>
+                <h3>The Cultural table: Immersive web & VR Experience, 2025</h3>
+                <p>This multidisciplinary project explores cultural cuisine and shared global storytelling through a responsive web platform and an immersive VR dining experience. For the web interface, I designed initial layouts in Figma and iterated through user testing to streamline navigation, developing the final site using Visual Studio Code to feature cultural histories, recipes, and interactive menus. Complementing the web presence, I built a 3D virtual reality diorama featuring traditional dishes from Japanese and Mexican cultures, utilizing VR controllers and spatial environments to create an engaging, interactive cultural exploration.</p>
+                <a href="project.html?id=cultural-table" class="btn-secondary">View Process &rarr;</a>
+              </article>
+
+              <!--<article class="project-card">
+                <div class="project-tag">3D</div>
+                <h3>Coffee Shop: 3D modeling, 2024</h3>
+                <p>3D modeling and environment layout....... COMING SOON!</p>
+                <a href="project.html?id=project4-3d-modeling" class="btn-secondary">View Process &rarr;</a>
+              </article>-->
+            </div>
+          </div>
+
+          <div class="category-panel" id="animations-video" role="tabpanel">
+            <div class="projects-grid">
+               <article class="project-card">
+                <div class="project-tag">2D Animation</div>
+                <h3>Feline Confection: Metamorphic Animation, 2024</h3>
+                <p>This short 2D animation explores playful character transformation and whimsical storytelling. The piece features a frame-by-frame sequence of a calico cat smoothly morphing into a melting ice cream cone, emphasizing fluid transitions, expressive character design, and creative timing. By combining clean line art with quirky concept art, the animation showcases dynamic motion principles and lighthearted visual humor.</p>
+                <a href="project.html?id=project-2-2d-animation" class="btn-secondary">View Process &rarr;</a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-tag">2D Animation</div>
+                <h3>Bilbo: Animated Elephant, 2024</h3>
+                <p>This 2D character animation project brings to life Bilbo, a whimsical vector elephant character, focusing on expressive movement and character personality. Created in Adobe Animate, I applied fundamental principles of animation including squash and stretch, anticipation, and dynamic arcs to animate trunk movement. A key technical challenge was achieving fluid frame transitions and maintaining consistent character proportions across keyframes during rapid motion. </p>
+                <a href="project.html?id=project06-bilbo" class="btn-secondary">View Process &rarr;</a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-tag">Video</div>
+                <h3>United We Stand Video, 2024</h3>
+                <p>This digital short film explores community resilience, survival, and emotional processing in the aftermath of Hurricane Helene. The narrative follows an animated protagonist navigating a severe storm event and its post-disaster landscape, incorporating expressive environmental design, atmospheric pacing, and reflective themes on legacy and community strength. </p>
+                <a href="project.html?id=project4-short-film" class="btn-secondary">View Process &rarr;</a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-tag">Social Media Video</div>
+                <h3>Instagram Reel: Soccer Cleats, 2023</h3>
+                <p>This video project was created for Instagram to advertise professional soccer boots targeted toward women players. Using digital video editing and motion graphics tools, I designed an eye-catching social media reel featuring vibrant color palettes, bold pricing typography, and a prominent "BUY NOW" call-to-action button to drive commercial sales.</p>
+                <a href="project.html?id=project03-soccer-cleats" class="btn-secondary">View Process &rarr;</a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-tag">Stop Motion Animation</div>
+                <h3>Stop Motion Animation: Nap time, 2024</h3>
+                <p>This hand-drawn stop-motion animation project explores narrative pacing and practical character movement using paper cut-out illustrations. Set to a playful storyline, the animation opens with a sleeping cat during "Nap Time," transitioning to a red car driving down a suburban street past a house and a "DO NOT ENTER" sign, culminating in a humorous collision where the cat startles awake and leaps out the window as the car crashes.</p>
+                <a href="project.html?id=project3-stop-motion" class="btn-secondary">View Process &rarr;</a>
+              </article>        
+
+              <article class="project-card">
+                <div class="project-tag">Motion Graphic Animation</div>
+                <h3>Hola Carolina: Info Animation, 2022</h3>
+                <p>This motion graphics video was designed as an informational animation for Hola Carolina, focusing on community outreach and clear visual communication. Using Adobe After Effects, I animated the vibrant branded logo and integrated kinetic typography alongside vector shape transitions to break down essential public information into digestible, engaging visual sequences.</p>
+                <a href="project.html?id=project07-holacarolina" class="btn-secondary">View Process &rarr;</a>
+              </article>
+            </div>
+          </div>
+
+          <div class="category-panel" id="graphic-web" role="tabpanel">
+            <div class="projects-grid">
+              <article class="project-card">
+                <div class="project-tag">Graphic and Web Design</div>
+                <h3>MAAR LLC Brand Identity & Web Redesign, 2025</h3>
+                <p>This comprehensive branding and digital redesign project establishes a cohesive visual identity and complete website overhaul for MAAR LLC, a regional fencing and property improvement company. The design centers around a custom logo featuring mountain motifs and rustic textures that reflect regional geography and core trade services. Building upon these brand guidelines, I redesigned the company’s website.</p>
+                <a href="project.html?id=maar-company" class="btn-secondary">View Process &rarr;</a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-tag">Graphic and Web Design</div>
+                <h3>Baby Bull Restaurant: Branding, 2023</h3>
+                <p>This brand identity project developed a cohesive visual system for Baby Bull, a local burger restaurant. Working from a conceptual redesign brief, I created a custom double-'B' monogram logo, defined a warm color palette, and established a typographic hierarchy for brand guidelines, menus, and marketing assets. A key technical challenge was crafting a flexible logo system that remains legible across diverse scales and physical touchpoints, from digital packaging mockups to physical storefront signage.</p>
+                <a href="project.html?id=babybull" class="btn-secondary">View Process &rarr;</a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-tag">Graphic, Web Design</div>
+                <h3>The Asheville Florist: Branding, Animation, & Web Design, 2024</h3>
+                <p>This multidisciplinary rebranding project developed a modern visual identity, motion graphics logo reveal, and responsive website concept for The Asheville Florist. Designed to bring contemporary appeal to a local business, I created custom floral vector mark concepts, defined a bold color palette, and built animated brand assets alongside a user-friendly e-commerce web layout.</p>
+                <a href="project.html?id=project08-florist" class="btn-secondary">View Process &rarr;</a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-tag">Web Design</div>
+                <h3>CIEE: Website Design, 2023</h3>
+                <p>This website design project developed a concept for the Council on International Education Exchange (CIEE), focusing on study abroad and intercultural programs. Using wireframing and interface design tools, I structured navigation pathways, established clear visual hierarchy, and integrated global-themed imagery to make study abroad resources accessible and inviting for students. </p>
+                <a href="project.html?id=project02-ciee" class="btn-secondary">View Process &rarr;</a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-tag">UX/UI Design</div>
+                <h3>Happy Trails: Mobile App, 2023</h3>
+                <p>This mobile application UX/UI project designed an iOS platform concept, Happy Trails, to help outdoor enthusiasts discover, navigate, and track nearby hiking routes with confidence. Using user-centered design methodologies, I mapped out intuitive user flows, created high-fidelity interactive screens, and established an outdoor-inspired design system. A key technical challenge was designing an offline-capable navigation interface that presents critical trail data (elevation, distance, difficulty) without cluttering small mobile screens.</p>
+                <a href="project.html?id=project04-mobile-app" class="btn-secondary">View Process &rarr;</a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-tag">UX/UI Design</div>
+                <h3>Seeds of Success: Digital Advocacy & STEM Platform, 2026</h3>
+                <p>This interactive digital platform and immersive VR learning module was developed in partnership with McCullough Institute and the Buncombe County Schools Migrant Education Program (BCS MEP) to support sustainable agriculture and academic advocacy for migrant youth. The project features STEM learning modules, responsive web layouts, and an interactive VR experience designed to bridge educational gaps and gamify learning. By combining user-centered UX/UI design with spatial computing and meaningful community storytelling, the platform serves as an engaging digital hub for students, families, and educators.</p>
+                <a href="project.html?id=seeds-of-success" class="btn-secondary">View Process &rarr;</a>
+              </article>
+              
+            </div>
+          </div>
+
+          <div class="category-panel" id="posters" role="tabpanel">
+            <div class="projects-grid">
+              <article class="project-card">
+                <div class="project-tag">Poster</div>
+                <h3>The Cowboys World Tour Poster, 2021</h3>
+                <p>For "The Cowboys World Tour", I constructed a dynamic photomontage layering country iconography with iconic urban landmarks, using dropped shadows, arched typography, and perspective scaling to evoke high-energy concert visuals.</p>
+                <a href="project.html?id=cowboys" class="btn-secondary">View Process &rarr;</a>
+              </article>
+
+              <article class="project-card">
+                <div class="project-tag">Poster</div>
+                <h3>ZenDog Spa Poster, 2021</h3>
+                <p>For "ZenDog Spa", I designed a service pricing card focusing on visual hierarchy, warm color palettes, and clear information layout to enhance customer readability. A technical challenge was balancing complex background photo elements with sharp typographic readability. </p>
+                <a href="project.html?id=zendog-spa" class="btn-secondary">View Process &rarr;</a>
+              </article>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="theme-tab-wrapper">
+          <button id="theme-toggle" class="theme-tab">Light / Dark</button>
+        </div>
+      </section>
+
+      <footer class="window-footer"></footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+
+</html>

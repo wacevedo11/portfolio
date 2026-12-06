@@ -1,0 +1,714 @@
+/* pastel blue and dark mode variables */
+   :root {
+    --bg-outer: #dbeafe;         /* Soft pastel sky blue page backdrop */
+    --bg-window: #f4f9ff;        /* Very light ice-blue window interior */
+    --bg-card: #ffffff;          /* Crisp white card fill */
+    --bg-header: #bfdbfe;        /* Pastel powder blue header bar */
+    --accent-pastel: #93c5fd;    /* Soft cornflower blue highlight */
+    --accent-lavender: #e0e7ff;  /* Subtle pastel periwinkle accent */
+    --border-color: #1e293b;     /* Deep slate ink for retro outlines */
+    --text-main: #1e293b;
+    --text-muted: #475569;
+    --shadow-offset: 5px 5px 0px #1e293b;
+  }
+  
+  /* Dark Mode Palette */
+  body.dark-mode {
+    --bg-outer: #0f172a;
+    --bg-window: #1e293b;
+    --bg-card: #283548;
+    --bg-header: #1d3557;
+    --accent-pastel: #60a5fa;
+    --accent-lavender: #334155;
+    --border-color: #93c5fd;
+    --text-main: #f1f5f9;
+    --text-muted: #cbd5e1;
+    --shadow-offset: 5px 5px 0px #60a5fa;
+  }
+  
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    background-color: var(--bg-outer);
+    color: var(--text-main);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  h1, h2, h3, .logo-box, .main-nav a, .theme-tab, .project-tag {
+    font-family: 'Space Mono', monospace;
+  }
+  
+  .browser-window {
+    width: 100%;
+    max-width: 1020px;
+    background-color: var(--bg-window);
+    border: 2.5px solid var(--border-color);
+    box-shadow: var(--shadow-offset);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+  }
+  
+  /* Top Header Bar */
+  .window-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.75rem;
+    background-color: var(--bg-header);
+    border-bottom: 2.5px solid var(--border-color);
+  }
+  
+  .logo-box {
+    display: inline-block;
+    padding: 0.45rem 1.1rem;
+    background-color: var(--bg-card);
+    border: 2px solid var(--border-color);
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    box-shadow: 3px 3px 0px var(--border-color);
+    transition: transform 0.15s ease;
+  }
+  
+  .logo-box:hover {
+    transform: translate(-1px, -1px);
+  }
+  
+  .main-nav {
+    display: flex;
+    gap: 2rem;
+  }
+  
+  .main-nav a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 0.25rem 0.5rem;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s ease;
+  }
+  
+  .main-nav a:hover,
+  .main-nav a.active {
+    border-bottom: 2.5px solid var(--border-color);
+  }
+
+  .hero-split {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    min-height: 500px;
+  }
+  
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3rem 2.5rem 0 2.5rem;
+    border-right: 2.5px solid var(--border-color);
+    position: relative;
+  }
+  
+  /* The "HEY!!" Card with Dashed Line */
+  .intro-card {
+    background-color: var(--bg-card);
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: var(--shadow-offset);
+    margin: auto 0;
+  }
+  
+  .intro-card h1 {
+    font-size: 2.75rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.75rem;
+  }
+  
+  .dashed-divider {
+    border: none;
+    border-top: 2.5px dashed var(--border-color);
+    margin: 1rem 0 1.25rem 0;
+  }
+  
+  .intro-card p {
+    font-size: 1.15rem;
+    line-height: 1.65;
+    color: var(--text-main);
+  }
+  
+  .card-actions {
+    margin-top: 1.5rem;
+  }
+  
+  /* Bottom "Light / Dark" Folder Tab */
+  .theme-tab-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 2rem;
+  }
+  
+  .theme-tab {
+    background-color: var(--accent-lavender);
+    color: var(--text-main);
+    border: 2px solid var(--border-color);
+    border-bottom: none;
+    border-radius: 12px 12px 0 0;
+    padding: 0.45rem 1.25rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+  }
+  
+  .theme-tab:hover {
+    background-color: var(--accent-pastel);
+  }
+  
+  /* Right Column: Portrait Image */
+  .hero-right {
+    background-color: #b9def8;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    overflow: hidden;
+  }
+  
+  .profile-photo {
+    width: 100%;
+    height: 100%;
+    max-height: 520px;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+  }
+  
+  /* Bottom Strip */
+  .window-footer {
+    height: 16px;
+    background-color: var(--bg-header);
+    border-top: 2.5px solid var(--border-color);
+  }
+
+  .page-content {
+    padding: 2.5rem 2.5rem 0 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 500px;
+  }
+  
+  .page-header-box {
+    margin-bottom: 2rem;
+  }
+  
+  .page-header-box h2 {
+    font-size: 2rem;
+  }
+  
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .project-card {
+    background-color: var(--bg-card);
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 4px 4px 0px var(--border-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+  
+  .project-tag {
+    font-size: 0.75rem;
+    background-color: var(--accent-lavender);
+    padding: 0.25rem 0.6rem;
+    border: 1.5px solid var(--border-color);
+    border-radius: 6px;
+    align-self: flex-start;
+  }
+  
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 1.5rem;
+    margin: auto 0;
+  }
+  
+  .skills-list {
+    list-style: square;
+    padding-left: 1.25rem;
+    line-height: 1.9;
+  }
+  
+  /* Buttons & Form */
+  .btn-primary, .btn-secondary {
+    display: inline-block;
+    padding: 0.65rem 1.25rem;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--text-main);
+    background-color: var(--accent-pastel);
+    border: 2px solid var(--border-color);
+    border-radius: 6px;
+    box-shadow: 3px 3px 0px var(--border-color);
+    cursor: pointer;
+    transition: transform 0.15s ease;
+  }
+  
+  .btn-secondary {
+    background-color: var(--bg-window);
+    margin-top: 0.5rem;
+  }
+  
+  .btn-primary:hover, .btn-secondary:hover {
+    transform: translate(-2px, -2px);
+  }
+  
+  .contact-box {
+    max-width: 580px;
+    width: 100%;
+    margin: 0 auto;
+  }
+  
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+  
+  .contact-form label {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    padding: 0.65rem;
+    border: 2px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--bg-window);
+    color: var(--text-main);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+  }
+  
+  .form-status {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+  }
+  
+  /* mobile designs */
+  @media (max-width: 768px) {
+    .window-header {
+      flex-direction: column;
+      gap: 1rem;
+    }
+  
+    .hero-split, .about-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .hero-left {
+      border-right: none;
+      border-bottom: 2.5px solid var(--border-color);
+      padding: 2rem 1.5rem 0 1.5rem;
+    }
+  
+    .profile-photo {
+      max-height: 380px;
+    }
+  }
+
+.folder-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.folder-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.65rem;
+  padding: 0.5rem;
+  transition: transform 0.15s ease;
+}
+
+.folder-btn:hover {
+  transform: translateY(-4px);
+}
+
+/* CSS Folder Shape */
+.folder-icon {
+  width: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.folder-tab {
+  width: 44px;
+  height: 12px;
+  background-color: var(--bg-header);
+  border: 2px solid var(--border-color);
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  transition: background-color 0.2s ease;
+}
+
+.folder-body {
+  width: 100%;
+  height: 68px;
+  background-color: var(--bg-header);
+  border: 2px solid var(--border-color);
+  border-radius: 0 8px 8px 8px;
+  box-shadow: 4px 4px 0px var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text-main);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Active / Selected Folder State */
+.folder-btn.active .folder-tab,
+.folder-btn.active .folder-body {
+  background-color: var(--accent-pastel);
+}
+
+.folder-btn.active .folder-body {
+  box-shadow: 2px 2px 0px var(--border-color);
+  transform: translate(2px, 2px);
+}
+
+.folder-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.3;
+  padding: 0.2rem 0.45rem;
+  border-radius: 4px;
+}
+
+.folder-btn.active .folder-label {
+  background-color: var(--accent-lavender);
+  border: 1.5px solid var(--border-color);
+}
+
+/* Open Folder Contents Box */
+.folder-contents-box {
+  background-color: var(--bg-card);
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  box-shadow: var(--shadow-offset);
+  overflow: hidden;
+}
+
+.folder-path-bar {
+  background-color: var(--accent-lavender);
+  border-bottom: 2px solid var(--border-color);
+  padding: 0.55rem 1.25rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.category-panel {
+  display: none;
+  padding: 1.5rem;
+  animation: fadeInFolder 0.25s ease;
+}
+
+.category-panel.active {
+  display: block;
+}
+
+@keyframes fadeInFolder {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive 2x2 Folder Grid on Mobile */
+@media (max-width: 768px) {
+  .folder-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .folder-icon {
+    width: 95px;
+  }
+
+  .folder-body {
+    height: 58px;
+  }
+}
+
+/* ==========================================
+   ABOUT PAGE - EQUAL HEIGHT CARDS
+========================================== */
+
+.about-grid {
+  align-items: stretch;
+}
+
+.about-grid .intro-card {
+  margin: 0;
+  min-width: 0;
+}
+
+
+/* ==========================================
+ PROJECT PROCESS PAGE
+========================================== */
+
+.process-top-bar {
+  margin-bottom: 2rem;
+}
+
+.process-container {
+  width: 100%;
+  min-width: 0;
+}
+
+.folder-path-bar {
+  overflow-wrap: anywhere;
+}
+
+.process-body {
+  padding: 2rem;
+  min-width: 0;
+}
+
+
+/* Project introduction */
+
+.process-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.process-header h1 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.process-header p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--text-main);
+}
+
+.process-header .dashed-divider {
+  width: 100%;
+  margin: 0.5rem 0;
+}
+
+
+/* ==========================================
+ MULTIMEDIA GALLERY
+========================================== */
+
+.process-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+  min-width: 0;
+}
+
+.process-media {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+
+/* PNG, JPG, GIF and other images */
+
+.process-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+
+/* PDF viewer */
+
+.process-pdf {
+  display: block;
+  width: 100%;
+  height: 850px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--bg-card);
+}
+
+
+/* Video player */
+
+.process-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+  background-color: #000;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+}
+
+
+/* Image and video captions */
+
+.process-gallery figcaption {
+  margin-top: 0.75rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+
+/* Open PDF button */
+
+.process-gallery .btn-secondary {
+  margin-top: 1rem;
+}
+
+
+/* Coming soon message */
+
+.process-coming-soon {
+  padding: 3rem 1rem;
+  text-align: center;
+  font-family: 'Space Mono', monospace;
+  background-color: var(--bg-window);
+  border: 2px dashed var(--border-color);
+  border-radius: 8px;
+  color: var(--text-muted);
+}
+
+
+/* ==========================================
+ RESPONSIVE DESIGN - TABLETS
+========================================== */
+
+@media (max-width: 768px) {
+
+  .process-body {
+      padding: 1.25rem;
+  }
+
+  .process-header h1 {
+      font-size: 1.5rem;
+  }
+
+  .process-header p {
+      font-size: 1rem;
+  }
+
+  .process-gallery {
+      gap: 1.5rem;
+  }
+
+  .process-pdf {
+      height: 550px;
+  }
+
+  .process-video {
+      max-height: 450px;
+  }
+
+}
+
+/* mobile design */
+
+@media (max-width: 480px) {
+
+  .page-content:has(.process-container) {
+      padding: 1rem 1rem 0;
+  }
+
+  .process-body {
+      padding: 0.85rem;
+  }
+
+  .process-header h1 {
+      font-size: 1.25rem;
+  }
+
+  .process-header p {
+      font-size: 0.95rem;
+  }
+
+  .process-pdf {
+      height: 400px;
+  }
+
+  .process-gallery {
+      gap: 1rem;
+  }
+
+  .process-gallery figcaption {
+      font-size: 0.75rem;
+  }
+
+  .process-top-bar .btn-secondary {
+      font-size: 0.75rem;
+      padding: 0.65rem 0.8rem;
+  }
+
+  .process-container .folder-path-bar {
+      font-size: 0.7rem;
+      padding: 0.75rem;
+  }
+
+}

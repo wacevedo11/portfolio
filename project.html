@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Process | Wendy's Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;1,9..40,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    <main class="browser-window">
+      <header class="window-header">
+        <a href="index.html" class="logo-box">WENDY.</a>
+        <nav class="main-nav">
+          <a href="work.html" class="active">Work</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </header>
+
+      <section class="page-content">
+        <div class="process-top-bar">
+          <a href="work.html" class="btn-secondary">&larr; Back to All Folders</a>
+        </div>
+
+        <div class="folder-contents-box process-container">
+          <div class="folder-path-bar">
+            <span id="project-path">C:\Portfolio\Work\</span>
+          </div>
+
+          <div id="project-detail-content" class="process-body">
+            <!-- Populated dynamically by script.js using projects-data.js -->
+          </div>
+        </div>
+
+        <div class="theme-tab-wrapper">
+          <button id="theme-toggle" class="theme-tab">Light / Dark</button>
+        </div>
+      </section>
+
+      <footer class="window-footer"></footer>
+    </main>
+
+    <script src="projects-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+
+</html>
